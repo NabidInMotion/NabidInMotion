@@ -1,16 +1,18 @@
-## Hi there 👋
+### Nabid In Motion : Study Hub
 
-<!--
-**NabidInMotion/NabidInMotion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Shahabub Alam (Nabid), a Data Scientist and ML Researcher in Berlin. I build free, local-first Machine Learning engineering resources focused on **Production AI**, **Concept Over Code**, and **System Design**.
 
-Here are some ideas to get you started:
+#### Study Hub & Curriculum
+- **Study Hub:** [nabidinmotion.com](https://nabidinmotion.com) (304 lessons, browser-native Python, 16 glass-box AI labs, zero accounts)
+- **Open-Source Curriculum (MIT):** [NabidAlam/road-to-machine-learning](https://github.com/NabidAlam/road-to-machine-learning)
+- **Interactive Python Courses:** [nabidinmotion.com/courses](https://nabidinmotion.com/courses)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Elsewhere
+- **YouTube:** [youtube.com/@NabidInMotion](https://www.youtube.com/@NabidInMotion)
+- **LinkedIn:** [linkedin.com/in/msanabid](https://www.linkedin.com/in/msanabid)
+- **Google Scholar:** [scholar.google.com](https://scholar.google.com/citations?user=VO1pXNwAAAAJ&hl=en)
+- **Substack:** [substack.com/@nabidinmotion](https://substack.com/@nabidinmotion)
+- **Contact:** contact@nabidinmotion.com
+
+---
+[Impressum](https://nabidinmotion.com/impressum.html) · [Privacy](https://nabidinmotion.com/privacy.html)
